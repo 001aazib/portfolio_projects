@@ -1,0 +1,13 @@
+Airtable Project Tracker
+This is a project Tracker built in Airtable to manage task and roles
+View live project: https://airtable.com/appWbJ3UeEO2Y6Hhc/shrL6qROiM51gVpQZ
+Features:
+    1. Track Team member by roles
+    2. Assign responsibilities
+    3. Simple dashboard for project management
+How to use:
+    1. Open the live link above
+    2. Duplicate the base to your Airtable workspace.
+    3. Start editing roles and task for your own projects
+
+Created by:  Aazib Qayyum
